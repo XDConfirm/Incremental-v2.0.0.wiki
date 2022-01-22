@@ -1,5 +1,6 @@
 # How does the cost increase work?
-    Every time you buy an upgrade, a random number is generated. As of now in V1.3, the cost of an upgrade is multiplied by an rng of about 1 - 4.
+    Every time you buy an upgrade, a random number is generated. 
+    As of now in V1.3, the cost of an upgrade is multiplied by an rng of about 1 - 4.
 
 # How did you make the costs?
     I just multiplied the cost of the clickers by the other upgrades cps. 
